@@ -8,7 +8,8 @@
  * handles only behaviour and game logic.
  */
 
-import Mastermind from "./Mastermind.js";
+import { Mastermind } from './Mastermind.js';
+import R from './ramda.js';
 const {
     CHORD_MAX_ATTEMPTS,
     MAX_ATTEMPTS,
